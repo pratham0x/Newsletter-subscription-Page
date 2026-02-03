@@ -4,10 +4,10 @@
     box-sizing: border-box;
 }
 
-html,body{
+body{
     width:100%;
     height:100%;
- background-color:rgb(255, 236, 236);
+ background-color:rgb(246, 215, 215);
  font-family:arial,Arial, Helvetica, sans-serif;
  display: flex;
  align-items: center;
@@ -16,10 +16,10 @@ html,body{
  color:#c04d97c9;
 }
 
-.subscription-container{
-    padding: 40px;
-    border-radius: 10px;
-    border: 2px solid black;
+.subscription-container{    
+padding: 40px;
+border-radius: 10px;
+border: 2px solid black;
 box-shadow:0 6px 12px 24px;
 background-color: #fafafa73;
 backdrop-filter: blur(12px);
@@ -29,19 +29,24 @@ width:100%;
 z-index: 2;
 }
 
+.subscription-container h2{
+    font-size: 22px;
+margin-bottom: 20px;
+}
+
 .subscription-form{
     display: flex;
-    direction: column;
+    flex-direction: column;
     gap:12px;
     margin-bottom:15px;
-    background-color: black;
+  
 }
 
 .subscription-form input[type="email"] {
 padding:12px;
 border: 1px solid #00cc00;
 border-radius: 5px;
-background-color: black;
+background-color: rgb(226, 190, 236);
 color:#c04d97c9;
 }
 
@@ -59,6 +64,11 @@ font-weight:bold;
 cursor:pointer;
 }
 
-.Subscription-form button:hover{
-    background-color: #a870e8;
+.subscription-form button:hover{
+    background-color: #b586ec;
+}
+
+.info-text{
+    font-size: 14px;
+    color:rgb(146, 14, 146);
 }
